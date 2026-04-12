@@ -1,0 +1,50 @@
+[0.032s] Invoking command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tjk/chapt6/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt6/chapt6_ws/install/fishbot_description
+[0.605s] -- The C compiler identification is GNU 11.4.0
+[1.018s] -- The CXX compiler identification is GNU 11.4.0
+[1.092s] -- Detecting C compiler ABI info
+[1.338s] -- Detecting C compiler ABI info - done
+[1.351s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.352s] -- Detecting C compile features
+[1.363s] -- Detecting C compile features - done
+[1.372s] -- Detecting CXX compiler ABI info
+[1.489s] -- Detecting CXX compiler ABI info - done
+[1.497s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.498s] -- Detecting CXX compile features
+[1.498s] -- Detecting CXX compile features - done
+[1.585s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.771s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.943s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.032s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.033s] -- Added test 'lint_cmake' to check CMake code style
+[2.034s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.037s] -- Added test 'xmllint' to check XML markup files
+[2.042s] -- Configuring done
+[2.044s] -- Generating done
+[2.045s] -- Build files have been written to: /home/tjk/chapt6/chapt6_ws/build/fishbot_description
+[2.049s] Invoked command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tjk/chapt6/chapt6_ws/src/fishbot_description -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt6/chapt6_ws/install/fishbot_description
+[2.051s] Invoking command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt6/chapt6_ws/build/fishbot_description -- -j8 -l8
+[2.080s] Invoked command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt6/chapt6_ws/build/fishbot_description -- -j8 -l8
+[2.086s] Invoking command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt6/chapt6_ws/build/fishbot_description
+[2.092s] -- Install configuration: ""
+[2.092s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/launch
+[2.092s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/launch/display_robot.launch.py
+[2.092s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf
+[2.092s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.pdf
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.gv
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/urdf/first_robot.urdf
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/package_run_dependencies/fishbot_description
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/parent_prefix_path/fishbot_description
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.sh
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/ament_prefix_path.dsv
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.sh
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/environment/path.dsv
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.bash
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.sh
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.zsh
+[2.093s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/local_setup.dsv
+[2.094s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/package.dsv
+[2.094s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/ament_index/resource_index/packages/fishbot_description
+[2.094s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig.cmake
+[2.094s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/cmake/fishbot_descriptionConfig-version.cmake
+[2.094s] -- Installing: /home/tjk/chapt6/chapt6_ws/install/fishbot_description/share/fishbot_description/package.xml
+[2.095s] Invoked command in '/home/tjk/chapt6/chapt6_ws/build/fishbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt6/chapt6_ws/build/fishbot_description
