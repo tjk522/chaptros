@@ -1,0 +1,42 @@
+[0.656s] Invoking command in '/home/tjk/chapt2/chapt2_ws/src/demo_python_pkg': AMENT_PREFIX_PATH=/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg PYTHONPATH=/home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data
+[0.934s] running egg_info
+[0.935s] creating ../../build/demo_python_pkg/demo_python_pkg.egg-info
+[0.936s] writing ../../build/demo_python_pkg/demo_python_pkg.egg-info/PKG-INFO
+[0.936s] writing dependency_links to ../../build/demo_python_pkg/demo_python_pkg.egg-info/dependency_links.txt
+[0.936s] writing entry points to ../../build/demo_python_pkg/demo_python_pkg.egg-info/entry_points.txt
+[0.936s] writing requirements to ../../build/demo_python_pkg/demo_python_pkg.egg-info/requires.txt
+[0.936s] writing top-level names to ../../build/demo_python_pkg/demo_python_pkg.egg-info/top_level.txt
+[0.937s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.938s] reading manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.938s] adding license file 'LICENSE'
+[0.939s] writing manifest file '../../build/demo_python_pkg/demo_python_pkg.egg-info/SOURCES.txt'
+[0.939s] running build
+[0.940s] running build_py
+[0.940s] creating /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build
+[0.940s] creating /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib
+[0.940s] creating /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.940s] copying demo_python_pkg/__init__.py -> /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.940s] copying demo_python_pkg/python_node.py -> /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.940s] copying demo_python_pkg/person_node.py -> /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg
+[0.940s] running install
+[0.940s] running install_lib
+[0.941s] creating /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg
+[0.941s] copying /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg/__init__.py -> /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg
+[0.941s] copying /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg/python_node.py -> /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg
+[0.941s] copying /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build/lib/demo_python_pkg/person_node.py -> /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg
+[0.942s] byte-compiling /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg/__init__.py to __init__.cpython-310.pyc
+[0.942s] byte-compiling /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg/python_node.py to python_node.cpython-310.pyc
+[0.942s] byte-compiling /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg/person_node.py to person_node.cpython-310.pyc
+[0.942s] running install_data
+[0.942s] creating /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/share/ament_index
+[0.942s] creating /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/share/ament_index/resource_index
+[0.942s] creating /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/share/ament_index/resource_index/packages
+[0.943s] copying resource/demo_python_pkg -> /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/share/ament_index/resource_index/packages
+[0.943s] copying package.xml -> /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/share/demo_python_pkg
+[0.943s] running install_egg_info
+[0.944s] Copying ../../build/demo_python_pkg/demo_python_pkg.egg-info to /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages/demo_python_pkg-0.0.0-py3.10.egg-info
+[0.945s] running install_scripts
+[0.966s] Installing person_node script to /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[0.966s] Installing python_node script to /home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/demo_python_pkg
+[0.967s] writing list of installed files to '/home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/install.log'
+[1.003s] Invoked command in '/home/tjk/chapt2/chapt2_ws/src/demo_python_pkg' returned '0': AMENT_PREFIX_PATH=/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg PYTHONPATH=/home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt2/chapt2_ws/install/demo_python_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_pkg build --build-base /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/build install --record /home/tjk/chapt2/chapt2_ws/build/demo_python_pkg/install.log --single-version-externally-managed install_data

@@ -1,0 +1,79 @@
+[0.023s] Invoking command in '/home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg -- -j8 -l8
+[0.213s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.551s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.681s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.693s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.727s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.760s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.795s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.895s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.908s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.149s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.320s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.449s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.449s] -- Configured cppcheck include dirs: /home/tjk/chapt2/chapt2_ws/src/demo_cpp_pkg/include
+[1.449s] -- Configured cppcheck exclude dirs and/or files: 
+[1.451s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.454s] -- Added test 'lint_cmake' to check CMake code style
+[1.456s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.460s] -- Added test 'uncrustify' to check C / C++ code style
+[1.460s] -- Configured uncrustify additional arguments: 
+[1.461s] -- Added test 'xmllint' to check XML markup files
+[1.464s] -- Configuring done
+[1.588s] -- Generating done
+[1.594s] -- Build files have been written to: /home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg
+[1.622s] [35m[1mConsolidate compiler generated dependencies of target learn_funcational[0m
+[1.628s] [35m[1mConsolidate compiler generated dependencies of target learn_lambda[0m
+[1.631s] [  7%] [32mBuilding CXX object CMakeFiles/learn_thread.dir/src/learn_thread.cpp.o[0m
+[1.637s] [35m[1mConsolidate compiler generated dependencies of target person_node[0m
+[1.639s] [ 14%] [32mBuilding CXX object CMakeFiles/learn_lambda.dir/src/learn_lambda.cpp.o[0m
+[1.640s] [35m[1mConsolidate compiler generated dependencies of target cpp_node[0m
+[1.641s] [ 21%] [32mBuilding CXX object CMakeFiles/learn_funcational.dir/src/learn_funcational.cpp.o[0m
+[1.645s] [35m[1mConsolidate compiler generated dependencies of target learn_auto[0m
+[1.656s] [35m[1mConsolidate compiler generated dependencies of target learn_shared_ptr[0m
+[1.658s] [ 28%] [32mBuilding CXX object CMakeFiles/person_node.dir/src/person_node.cpp.o[0m
+[1.660s] [ 35%] [32mBuilding CXX object CMakeFiles/cpp_node.dir/src/cpp_node.cpp.o[0m
+[1.660s] [ 42%] [32mBuilding CXX object CMakeFiles/learn_auto.dir/src/learn_auto.cpp.o[0m
+[1.671s] [ 50%] [32mBuilding CXX object CMakeFiles/learn_shared_ptr.dir/src/learn_shared_ptr.cpp.o[0m
+[2.667s] [ 64%] [32m[1mLinking CXX executable learn_funcational[0m
+[2.668s] [ 64%] [32m[1mLinking CXX executable learn_lambda[0m
+[2.668s] [ 71%] [32m[1mLinking CXX executable learn_auto[0m
+[2.669s] [ 78%] [32m[1mLinking CXX executable learn_shared_ptr[0m
+[3.069s] [ 78%] Built target learn_funcational
+[3.077s] [ 78%] Built target learn_auto
+[3.085s] [ 78%] Built target learn_lambda
+[3.087s] [ 78%] Built target learn_shared_ptr
+[6.222s] [ 92%] [32m[1mLinking CXX executable person_node[0m
+[6.222s] [ 92%] [32m[1mLinking CXX executable cpp_node[0m
+[6.621s] [ 92%] Built target person_node
+[6.622s] [ 92%] Built target cpp_node
+[7.451s] [100%] [32m[1mLinking CXX executable learn_thread[0m
+[7.622s] [100%] Built target learn_thread
+[7.632s] Invoked command in '/home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg -- -j8 -l8
+[7.640s] Invoking command in '/home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg
+[7.645s] -- Install configuration: ""
+[7.645s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/cpp_node
+[7.645s] -- Set runtime path of "/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/cpp_node" to ""
+[7.645s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/person_node
+[7.645s] -- Set runtime path of "/home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/person_node" to ""
+[7.646s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_auto
+[7.646s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_shared_ptr
+[7.646s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_lambda
+[7.646s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_funcational
+[7.647s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/lib/demo_cpp_pkg/learn_thread
+[7.648s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/package_run_dependencies/demo_cpp_pkg
+[7.648s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/parent_prefix_path/demo_cpp_pkg
+[7.649s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.sh
+[7.665s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/ament_prefix_path.dsv
+[7.666s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.sh
+[7.666s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/environment/path.dsv
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.bash
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.sh
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.zsh
+[7.667s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/local_setup.dsv
+[7.667s] -- Installing: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.dsv
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/ament_index/resource_index/packages/demo_cpp_pkg
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig.cmake
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/cmake/demo_cpp_pkgConfig-version.cmake
+[7.667s] -- Up-to-date: /home/tjk/chapt2/chapt2_ws/install/demo_cpp_pkg/share/demo_cpp_pkg/package.xml
+[7.673s] Invoked command in '/home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt2/chapt2_ws/build/demo_cpp_pkg
