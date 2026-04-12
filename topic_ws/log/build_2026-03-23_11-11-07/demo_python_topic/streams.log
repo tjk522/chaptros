@@ -1,0 +1,29 @@
+[1.421s] Invoking command in '/home/tjk/chapt3/topic_ws/src/demo_python_topic': PYTHONPATH=/home/tjk/chapt3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/tjk/chapt3/topic_ws/build/demo_python_topic/build install --record /home/tjk/chapt3/topic_ws/build/demo_python_topic/install.log --single-version-externally-managed install_data
+[1.660s] running egg_info
+[1.660s] writing ../../build/demo_python_topic/demo_python_topic.egg-info/PKG-INFO
+[1.661s] writing dependency_links to ../../build/demo_python_topic/demo_python_topic.egg-info/dependency_links.txt
+[1.661s] writing entry points to ../../build/demo_python_topic/demo_python_topic.egg-info/entry_points.txt
+[1.661s] writing requirements to ../../build/demo_python_topic/demo_python_topic.egg-info/requires.txt
+[1.661s] writing top-level names to ../../build/demo_python_topic/demo_python_topic.egg-info/top_level.txt
+[1.671s] reading manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[1.671s] adding license file 'LICENSE'
+[1.672s] writing manifest file '../../build/demo_python_topic/demo_python_topic.egg-info/SOURCES.txt'
+[1.672s] running build
+[1.672s] running build_py
+[1.672s] copying demo_python_topic/novel_sub_node.py -> /home/tjk/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[1.713s] copying demo_python_topic/novel_pub_node.py -> /home/tjk/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic
+[1.713s] running install
+[1.714s] running install_lib
+[1.725s] copying /home/tjk/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic/novel_sub_node.py -> /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[1.725s] copying /home/tjk/chapt3/topic_ws/build/demo_python_topic/build/lib/demo_python_topic/novel_pub_node.py -> /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic
+[1.726s] byte-compiling /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/novel_sub_node.py to novel_sub_node.cpython-310.pyc
+[1.729s] byte-compiling /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic/novel_pub_node.py to novel_pub_node.cpython-310.pyc
+[1.729s] running install_data
+[1.729s] running install_egg_info
+[1.731s] removing '/home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info' (and everything under it)
+[1.731s] Copying ../../build/demo_python_topic/demo_python_topic.egg-info to /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages/demo_python_topic-0.0.0-py3.10.egg-info
+[1.749s] running install_scripts
+[1.765s] Installing novel_pub_node script to /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/demo_python_topic
+[1.765s] Installing novel_sub_node script to /home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/demo_python_topic
+[1.766s] writing list of installed files to '/home/tjk/chapt3/topic_ws/build/demo_python_topic/install.log'
+[1.791s] Invoked command in '/home/tjk/chapt3/topic_ws/src/demo_python_topic' returned '0': PYTHONPATH=/home/tjk/chapt3/topic_ws/build/demo_python_topic/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt3/topic_ws/install/demo_python_topic/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_topic build --build-base /home/tjk/chapt3/topic_ws/build/demo_python_topic/build install --record /home/tjk/chapt3/topic_ws/build/demo_python_topic/install.log --single-version-externally-managed install_data

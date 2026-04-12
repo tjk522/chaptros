@@ -1,0 +1,26 @@
+[0.019s] Invoking command in '/home/tjk/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt3/topic_ws/build/demo_cpp_topic -- -j8 -l8
+[0.062s] [35m[1mConsolidate compiler generated dependencies of target turtle_circle[0m
+[0.080s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_circle.dir/src/turtle_circle.cpp.o[0m
+[4.372s] [100%] [32m[1mLinking CXX executable turtle_circle[0m
+[4.592s] [100%] Built target turtle_circle
+[4.604s] Invoked command in '/home/tjk/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt3/topic_ws/build/demo_cpp_topic -- -j8 -l8
+[4.617s] Invoking command in '/home/tjk/chapt3/topic_ws/build/demo_cpp_topic': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt3/topic_ws/build/demo_cpp_topic
+[4.623s] -- Install configuration: ""
+[4.623s] -- Installing: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle
+[4.624s] -- Set runtime path of "/home/tjk/chapt3/topic_ws/install/demo_cpp_topic/lib/demo_cpp_topic/turtle_circle" to ""
+[4.624s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/package_run_dependencies/demo_cpp_topic
+[4.624s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/parent_prefix_path/demo_cpp_topic
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.sh
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/ament_prefix_path.dsv
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.sh
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/environment/path.dsv
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.bash
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.sh
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.zsh
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/local_setup.dsv
+[4.625s] -- Installing: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.dsv
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/ament_index/resource_index/packages/demo_cpp_topic
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig.cmake
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/cmake/demo_cpp_topicConfig-version.cmake
+[4.625s] -- Up-to-date: /home/tjk/chapt3/topic_ws/install/demo_cpp_topic/share/demo_cpp_topic/package.xml
+[4.628s] Invoked command in '/home/tjk/chapt3/topic_ws/build/demo_cpp_topic' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt3/topic_ws/install/demo_python_topic:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt3/topic_ws/build/demo_cpp_topic
