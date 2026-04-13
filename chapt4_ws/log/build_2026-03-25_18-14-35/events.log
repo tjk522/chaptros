@@ -1,0 +1,422 @@
+[0.000000] (-) TimerEvent: {}
+[0.001182] (chapt4_interfaces) JobQueued: {'identifier': 'chapt4_interfaces', 'dependencies': OrderedDict()}
+[0.001325] (demo_cpp_service) JobQueued: {'identifier': 'demo_cpp_service', 'dependencies': OrderedDict([('chapt4_interfaces', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces')])}
+[0.001434] (demo_python_service) JobQueued: {'identifier': 'demo_python_service', 'dependencies': OrderedDict([('chapt4_interfaces', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces')])}
+[0.043518] (chapt4_interfaces) JobStarted: {'identifier': 'chapt4_interfaces'}
+[0.094372] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'cmake'}
+[0.099568] (-) TimerEvent: {}
+[0.113282] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'build'}
+[0.113899] (chapt4_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces', '--', '-j8', '-l8'], 'cwd': '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'tjk'), ('LC_TIME', 'en_HK.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tjk'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/tjk/chapt4'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1599'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1922'), ('BUNDLED_DEBUGPY_PATH', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4557'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tjk'), ('JOURNAL_STREAM', '8:22955'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tjk'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1757,unix/ubuntu:/tmp/.ICE-unix/1757'), ('INVOCATION_ID', 'dba67779572a495eb91e113c1814135c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_HK.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f994b63_9d3a_49cc_b583_624648371c01'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-60220dc36b116328.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/tjk/.config/Code/User/workspaceStorage/62bbd77cd10c3dc88018b1d033a1efe7/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_HK.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0Y90M3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1740e86139.sock'), ('GNOME_TERMINAL_SERVICE', ':1.257'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_HK.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_HK.UTF-8'), ('LC_IDENTIFICATION', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=644d84662fc639e27460eb6869c0e772'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_HK.UTF-8'), ('LC_PAPER', 'en_HK.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.200087] (-) TimerEvent: {}
+[0.303072] (-) TimerEvent: {}
+[0.404098] (-) TimerEvent: {}
+[0.412998] (chapt4_interfaces) StdoutLine: {'line': b'[  2%] Built target chapt4_interfaces__cpp\n'}
+[0.430582] (chapt4_interfaces) StdoutLine: {'line': b'[ 12%] Built target chapt4_interfaces__rosidl_generator_c\n'}
+[0.443968] (chapt4_interfaces) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_chapt4_interfaces\n'}
+[0.498487] (chapt4_interfaces) StdoutLine: {'line': b'[ 23%] Built target chapt4_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[0.498860] (chapt4_interfaces) StdoutLine: {'line': b'[ 33%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[0.499120] (chapt4_interfaces) StdoutLine: {'line': b'[ 43%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c\n'}
+[0.502495] (chapt4_interfaces) StdoutLine: {'line': b'[ 53%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[0.502785] (chapt4_interfaces) StdoutLine: {'line': b'[ 64%] Built target chapt4_interfaces__rosidl_typesupport_c\n'}
+[0.502930] (chapt4_interfaces) StdoutLine: {'line': b'[ 74%] Built target chapt4_interfaces__rosidl_typesupport_cpp\n'}
+[0.504807] (-) TimerEvent: {}
+[0.552063] (chapt4_interfaces) StdoutLine: {'line': b'[ 74%] Built target chapt4_interfaces\n'}
+[0.605737] (-) TimerEvent: {}
+[0.627974] (chapt4_interfaces) StdoutLine: {'line': b'[ 76%] Built target chapt4_interfaces__py\n'}
+[0.705957] (-) TimerEvent: {}
+[0.716670] (chapt4_interfaces) StdoutLine: {'line': b'[ 84%] Built target chapt4_interfaces__rosidl_generator_py\n'}
+[0.794798] (chapt4_interfaces) StdoutLine: {'line': b'[ 94%] Built target chapt4_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[0.795319] (chapt4_interfaces) StdoutLine: {'line': b'[ 94%] Built target chapt4_interfaces__rosidl_typesupport_c__pyext\n'}
+[0.801787] (chapt4_interfaces) StdoutLine: {'line': b'[100%] Built target chapt4_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.806592] (-) TimerEvent: {}
+[0.907381] (-) TimerEvent: {}
+[1.008564] (-) TimerEvent: {}
+[1.071400] (chapt4_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[1.071950] (chapt4_interfaces) StdoutLine: {'line': b'writing chapt4_interfaces.egg-info/PKG-INFO\n'}
+[1.072045] (chapt4_interfaces) StdoutLine: {'line': b'writing dependency_links to chapt4_interfaces.egg-info/dependency_links.txt\n'}
+[1.072134] (chapt4_interfaces) StdoutLine: {'line': b'writing top-level names to chapt4_interfaces.egg-info/top_level.txt\n'}
+[1.076646] (chapt4_interfaces) StdoutLine: {'line': b"reading manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'\n"}
+[1.079003] (chapt4_interfaces) StdoutLine: {'line': b"writing manifest file 'chapt4_interfaces.egg-info/SOURCES.txt'\n"}
+[1.110151] (-) TimerEvent: {}
+[1.209554] (chapt4_interfaces) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_chapt4_interfaces_egg\n'}
+[1.210338] (-) TimerEvent: {}
+[1.234501] (chapt4_interfaces) CommandEnded: {'returncode': 0}
+[1.244340] (chapt4_interfaces) JobProgress: {'identifier': 'chapt4_interfaces', 'progress': 'install'}
+[1.281187] (chapt4_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces'], 'cwd': '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'tjk'), ('LC_TIME', 'en_HK.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tjk'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/tjk/chapt4'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1599'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1922'), ('BUNDLED_DEBUGPY_PATH', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4557'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tjk'), ('JOURNAL_STREAM', '8:22955'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tjk'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1757,unix/ubuntu:/tmp/.ICE-unix/1757'), ('INVOCATION_ID', 'dba67779572a495eb91e113c1814135c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_HK.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f994b63_9d3a_49cc_b583_624648371c01'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-60220dc36b116328.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/tjk/.config/Code/User/workspaceStorage/62bbd77cd10c3dc88018b1d033a1efe7/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_HK.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0Y90M3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1740e86139.sock'), ('GNOME_TERMINAL_SERVICE', ':1.257'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_HK.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_HK.UTF-8'), ('LC_IDENTIFICATION', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=644d84662fc639e27460eb6869c0e772'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_HK.UTF-8'), ('LC_PAPER', 'en_HK.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[1.299316] (chapt4_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.299763] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/ament_index/resource_index/rosidl_interfaces/chapt4_interfaces\n'}
+[1.300565] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.300851] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.301075] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[1.301334] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.301707] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.301950] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.h\n'}
+[1.302049] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.h\n'}
+[1.302413] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__functions.c\n'}
+[1.302545] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.h\n'}
+[1.302609] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.h\n'}
+[1.302770] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.h\n'}
+[1.302920] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.c\n'}
+[1.303055] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__functions.h\n'}
+[1.303309] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.h\n'}
+[1.303482] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.h\n'}
+[1.303582] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.sh\n'}
+[1.303676] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/library_path.dsv\n'}
+[1.303764] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_c.so\n'}
+[1.303900] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.303991] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.304404] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[1.304572] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.304683] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.304801] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_c.h\n'}
+[1.305079] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_c.h\n'}
+[1.305150] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[1.305210] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.305347] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.305510] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[1.305621] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.305753] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.305839] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.c\n'}
+[1.306102] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_c.h\n'}
+[1.306204] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.c\n'}
+[1.306261] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_c.h\n'}
+[1.306320] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[1.306677] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_c.so\n'}
+[1.306808] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.306949] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.307044] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[1.307096] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.307398] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/face_detector.hpp\n'}
+[1.307511] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.307611] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__traits.hpp\n'}
+[1.307713] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__struct.hpp\n'}
+[1.307821] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__builder.hpp\n'}
+[1.307897] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__builder.hpp\n'}
+[1.307950] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.hpp\n'}
+[1.307993] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.hpp\n'}
+[1.308042] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__traits.hpp\n'}
+[1.308090] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__struct.hpp\n'}
+[1.308128] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/patrol.hpp\n'}
+[1.308198] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.308246] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg\n'}
+[1.308291] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[1.308336] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.308427] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.308475] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/dds_fastrtps\n'}
+[1.308521] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.308569] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[1.308621] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.308668] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces\n'}
+[1.308718] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv\n'}
+[1.308783] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail\n'}
+[1.308913] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.308987] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__rosidl_typesupport_introspection_cpp.hpp\n'}
+[1.309053] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/patrol__type_support.cpp\n'}
+[1.309101] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/include/chapt4_interfaces/chapt4_interfaces/srv/detail/face_detector__type_support.cpp\n'}
+[1.309157] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[1.309226] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_typesupport_cpp.so\n'}
+[1.309281] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.sh\n'}
+[1.309374] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/pythonpath.dsv\n'}
+[1.309486] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info\n'}
+[1.309563] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[1.309632] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[1.309722] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[1.309786] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[1.309905] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces\n'}
+[1.310038] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv\n'}
+[1.310155] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector.py\n'}
+[1.310246] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/__init__.py\n'}
+[1.310323] (-) TimerEvent: {}
+[1.311137] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_face_detector_s.c\n'}
+[1.311449] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_patrol_s.c\n'}
+[1.311603] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv/_patrol.py\n'}
+[1.311723] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/libchapt4_interfaces__rosidl_generator_py.so\n'}
+[1.311803] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.311903] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/__init__.py\n'}
+[1.311962] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.312021] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[1.312077] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.312132] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.312199] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/_chapt4_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.388582] (chapt4_interfaces) StdoutLine: {'line': b"Listing '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces'...\n"}
+[1.388903] (chapt4_interfaces) StdoutLine: {'line': b"Listing '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/srv'...\n"}
+[1.394365] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.394557] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.394883] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages/chapt4_interfaces/chapt4_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.395018] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/libchapt4_interfaces__rosidl_generator_py.so\n'}
+[1.395162] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.idl\n'}
+[1.395341] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.idl\n'}
+[1.395448] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector.srv\n'}
+[1.395544] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Request.msg\n'}
+[1.395654] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/FaceDetector_Response.msg\n'}
+[1.395732] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol.srv\n'}
+[1.395886] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol_Request.msg\n'}
+[1.395947] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/srv/Patrol_Response.msg\n'}
+[1.396010] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/ament_index/resource_index/package_run_dependencies/chapt4_interfaces\n'}
+[1.396069] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/ament_index/resource_index/parent_prefix_path/chapt4_interfaces\n'}
+[1.396123] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.sh\n'}
+[1.396268] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/ament_prefix_path.dsv\n'}
+[1.396362] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.sh\n'}
+[1.396499] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/environment/path.dsv\n'}
+[1.396547] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.bash\n'}
+[1.396589] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.sh\n'}
+[1.396645] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.zsh\n'}
+[1.396709] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/local_setup.dsv\n'}
+[1.396760] (chapt4_interfaces) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv\n'}
+[1.396810] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/ament_index/resource_index/packages/chapt4_interfaces\n'}
+[1.405822] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport.cmake\n'}
+[1.406152] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.407937] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.408186] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.409095] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.409298] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.410293] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[1.410468] (-) TimerEvent: {}
+[1.410990] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.411844] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_cppExport.cmake\n'}
+[1.412903] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.413027] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.413644] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.413751] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.414453] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[1.414585] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.415140] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport.cmake\n'}
+[1.415289] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/export_chapt4_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.415454] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[1.415524] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.415577] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.415625] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.415671] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.415712] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.415760] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.415799] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig.cmake\n'}
+[1.415840] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake/chapt4_interfacesConfig-version.cmake\n'}
+[1.415875] (chapt4_interfaces) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.xml\n'}
+[1.420517] (chapt4_interfaces) CommandEnded: {'returncode': 0}
+[1.468546] (chapt4_interfaces) JobEnded: {'identifier': 'chapt4_interfaces', 'rc': 0}
+[1.469390] (demo_cpp_service) JobStarted: {'identifier': 'demo_cpp_service'}
+[1.471652] (demo_python_service) JobStarted: {'identifier': 'demo_python_service'}
+[1.485036] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'cmake'}
+[1.498142] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'build'}
+[1.503515] (demo_cpp_service) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service', '--', '-j8', '-l8'], 'cwd': '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'tjk'), ('LC_TIME', 'en_HK.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tjk'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/tjk/chapt4'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1599'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1922'), ('BUNDLED_DEBUGPY_PATH', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4557'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tjk'), ('JOURNAL_STREAM', '8:22955'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tjk'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1757,unix/ubuntu:/tmp/.ICE-unix/1757'), ('INVOCATION_ID', 'dba67779572a495eb91e113c1814135c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_HK.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f994b63_9d3a_49cc_b583_624648371c01'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-60220dc36b116328.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/tjk/.config/Code/User/workspaceStorage/62bbd77cd10c3dc88018b1d033a1efe7/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_HK.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0Y90M3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1740e86139.sock'), ('GNOME_TERMINAL_SERVICE', ':1.257'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_HK.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_HK.UTF-8'), ('LC_IDENTIFICATION', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=644d84662fc639e27460eb6869c0e772'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_HK.UTF-8'), ('LC_PAPER', 'en_HK.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble')]), 'shell': False}
+[1.510945] (-) TimerEvent: {}
+[1.612615] (-) TimerEvent: {}
+[1.675364] (demo_cpp_service) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target turtle_control\x1b[0m\n'}
+[1.699555] (demo_cpp_service) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o\x1b[0m\n'}
+[1.701074] (demo_cpp_service) StdoutLine: {'line': b'[ 75%] Built target patrol_client\n'}
+[1.712691] (-) TimerEvent: {}
+[1.814012] (-) TimerEvent: {}
+[1.915122] (-) TimerEvent: {}
+[2.015753] (-) TimerEvent: {}
+[2.116515] (-) TimerEvent: {}
+[2.217532] (-) TimerEvent: {}
+[2.318273] (-) TimerEvent: {}
+[2.419711] (-) TimerEvent: {}
+[2.521698] (-) TimerEvent: {}
+[2.622355] (-) TimerEvent: {}
+[2.717826] (demo_python_service) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/demo_python_service', 'build', '--build-base', '/home/tjk/chapt4/chapt4_ws/build/demo_python_service/build', 'install', '--record', '/home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/tjk/chapt4/chapt4_ws/src/demo_python_service', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'tjk', 'LC_TIME': 'en_HK.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '2', 'LD_LIBRARY_PATH': '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/tjk', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/tjk/chapt4', 'TERM_PROGRAM_VERSION': '1.111.0', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'en_HK.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1599', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1922', 'BUNDLED_DEBUGPY_PATH': '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4557', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'tjk', 'JOURNAL_STREAM': '8:22955', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tjk', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/1757,unix/ubuntu:/tmp/.ICE-unix/1757', 'INVOCATION_ID': 'dba67779572a495eb91e113c1814135c', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_HK.UTF-8', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/5f994b63_9d3a_49cc_b583_624648371c01', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-60220dc36b116328.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/tjk/.config/Code/User/workspaceStorage/62bbd77cd10c3dc88018b1d033a1efe7/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'en_HK.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0Y90M3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-1740e86139.sock', 'GNOME_TERMINAL_SERVICE': ':1.257', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'en_HK.UTF-8', 'QT_ACCESSIBILITY': '1', 'NO_AT_BRIDGE': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_HK.UTF-8', 'LC_IDENTIFICATION': 'en_HK.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tjk/chapt4/chapt4_ws/build/demo_python_service', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=644d84662fc639e27460eb6869c0e772', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/tjk/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'en_HK.UTF-8', 'LC_PAPER': 'en_HK.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces'}, 'shell': False}
+[2.722699] (-) TimerEvent: {}
+[2.823336] (-) TimerEvent: {}
+[2.925920] (-) TimerEvent: {}
+[3.027674] (-) TimerEvent: {}
+[3.103552] (demo_python_service) StdoutLine: {'line': b'running egg_info\n'}
+[3.104396] (demo_python_service) StdoutLine: {'line': b'writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO\n'}
+[3.104680] (demo_python_service) StdoutLine: {'line': b'writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt\n'}
+[3.104918] (demo_python_service) StdoutLine: {'line': b'writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt\n'}
+[3.105179] (demo_python_service) StdoutLine: {'line': b'writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt\n'}
+[3.105417] (demo_python_service) StdoutLine: {'line': b'writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt\n'}
+[3.108610] (demo_python_service) StdoutLine: {'line': b"reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'\n"}
+[3.128739] (-) TimerEvent: {}
+[3.202867] (demo_python_service) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[3.203862] (demo_python_service) StdoutLine: {'line': b"writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'\n"}
+[3.204244] (demo_python_service) StdoutLine: {'line': b'running build\n'}
+[3.204514] (demo_python_service) StdoutLine: {'line': b'running build_py\n'}
+[3.205338] (demo_python_service) StdoutLine: {'line': b'running install\n'}
+[3.206203] (demo_python_service) StdoutLine: {'line': b'running install_lib\n'}
+[3.212062] (demo_python_service) StdoutLine: {'line': b'running install_data\n'}
+[3.213821] (demo_python_service) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.220521] (demo_python_service) StdoutLine: {'line': b"removing '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[3.221117] (demo_python_service) StdoutLine: {'line': b'Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info\n'}
+[3.229073] (-) TimerEvent: {}
+[3.254490] (demo_python_service) StdoutLine: {'line': b'running install_scripts\n'}
+[3.303403] (demo_python_service) StdoutLine: {'line': b'Installing face_detect_client_node script to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service\n'}
+[3.303969] (demo_python_service) StdoutLine: {'line': b'Installing face_detect_node script to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service\n'}
+[3.304266] (demo_python_service) StdoutLine: {'line': b'Installing learn_face_detect script to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service\n'}
+[3.304637] (demo_python_service) StdoutLine: {'line': b"writing list of installed files to '/home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log'\n"}
+[3.329957] (-) TimerEvent: {}
+[3.357688] (demo_python_service) CommandEnded: {'returncode': 0}
+[3.372651] (demo_python_service) JobEnded: {'identifier': 'demo_python_service', 'rc': 0}
+[3.430453] (-) TimerEvent: {}
+[3.531563] (-) TimerEvent: {}
+[3.637099] (-) TimerEvent: {}
+[3.738123] (-) TimerEvent: {}
+[3.840178] (-) TimerEvent: {}
+[3.943731] (-) TimerEvent: {}
+[4.044424] (-) TimerEvent: {}
+[4.145144] (-) TimerEvent: {}
+[4.245868] (-) TimerEvent: {}
+[4.347063] (-) TimerEvent: {}
+[4.447793] (-) TimerEvent: {}
+[4.549594] (-) TimerEvent: {}
+[4.651695] (-) TimerEvent: {}
+[4.752753] (-) TimerEvent: {}
+[4.853472] (-) TimerEvent: {}
+[4.954158] (-) TimerEvent: {}
+[5.054814] (-) TimerEvent: {}
+[5.155493] (-) TimerEvent: {}
+[5.256201] (-) TimerEvent: {}
+[5.358621] (-) TimerEvent: {}
+[5.460647] (-) TimerEvent: {}
+[5.562492] (-) TimerEvent: {}
+[5.663395] (-) TimerEvent: {}
+[5.764191] (-) TimerEvent: {}
+[5.864887] (-) TimerEvent: {}
+[5.967445] (-) TimerEvent: {}
+[6.068770] (-) TimerEvent: {}
+[6.170000] (-) TimerEvent: {}
+[6.241949] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:\x1b[m\x1b[K In lambda function:\n'}
+[6.242613] (demo_cpp_service) StderrLine: {'line': b'\x1b[01m\x1b[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:49:13:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Kno return statement in function returning non-void [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type\x07-Wreturn-type\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[6.242770] (demo_cpp_service) StderrLine: {'line': b'   49 |             \x1b[01;35m\x1b[K}\x1b[m\x1b[K\n'}
+[6.242863] (demo_cpp_service) StderrLine: {'line': b'      |             \x1b[01;35m\x1b[K^\x1b[m\x1b[K\n'}
+[6.270119] (-) TimerEvent: {}
+[6.370786] (-) TimerEvent: {}
+[6.471870] (-) TimerEvent: {}
+[6.572543] (-) TimerEvent: {}
+[6.673193] (-) TimerEvent: {}
+[6.774508] (-) TimerEvent: {}
+[6.876604] (-) TimerEvent: {}
+[6.977344] (-) TimerEvent: {}
+[7.078082] (-) TimerEvent: {}
+[7.178723] (-) TimerEvent: {}
+[7.281769] (-) TimerEvent: {}
+[7.382507] (-) TimerEvent: {}
+[7.483758] (-) TimerEvent: {}
+[7.584874] (-) TimerEvent: {}
+[7.685652] (-) TimerEvent: {}
+[7.786319] (-) TimerEvent: {}
+[7.887413] (-) TimerEvent: {}
+[7.988158] (-) TimerEvent: {}
+[8.089446] (-) TimerEvent: {}
+[8.190614] (-) TimerEvent: {}
+[8.304993] (-) TimerEvent: {}
+[8.406886] (-) TimerEvent: {}
+[8.508922] (-) TimerEvent: {}
+[8.610178] (-) TimerEvent: {}
+[8.710830] (-) TimerEvent: {}
+[8.812229] (-) TimerEvent: {}
+[8.913265] (-) TimerEvent: {}
+[9.015176] (-) TimerEvent: {}
+[9.116417] (-) TimerEvent: {}
+[9.217773] (-) TimerEvent: {}
+[9.319373] (-) TimerEvent: {}
+[9.420177] (-) TimerEvent: {}
+[9.520735] (-) TimerEvent: {}
+[9.621436] (-) TimerEvent: {}
+[9.722254] (-) TimerEvent: {}
+[9.823324] (-) TimerEvent: {}
+[9.924036] (-) TimerEvent: {}
+[10.024709] (-) TimerEvent: {}
+[10.125453] (-) TimerEvent: {}
+[10.226153] (-) TimerEvent: {}
+[10.328076] (-) TimerEvent: {}
+[10.430676] (-) TimerEvent: {}
+[10.531744] (-) TimerEvent: {}
+[10.632374] (-) TimerEvent: {}
+[10.733043] (-) TimerEvent: {}
+[10.834320] (-) TimerEvent: {}
+[10.935440] (-) TimerEvent: {}
+[11.036069] (-) TimerEvent: {}
+[11.136784] (-) TimerEvent: {}
+[11.237920] (-) TimerEvent: {}
+[11.338621] (-) TimerEvent: {}
+[11.439860] (-) TimerEvent: {}
+[11.541687] (-) TimerEvent: {}
+[11.642667] (-) TimerEvent: {}
+[11.743336] (-) TimerEvent: {}
+[11.844020] (-) TimerEvent: {}
+[11.944676] (-) TimerEvent: {}
+[12.045374] (-) TimerEvent: {}
+[12.146182] (-) TimerEvent: {}
+[12.247446] (-) TimerEvent: {}
+[12.348492] (-) TimerEvent: {}
+[12.449323] (-) TimerEvent: {}
+[12.549790] (-) TimerEvent: {}
+[12.650518] (-) TimerEvent: {}
+[12.751183] (-) TimerEvent: {}
+[12.851868] (-) TimerEvent: {}
+[12.952550] (-) TimerEvent: {}
+[13.053241] (-) TimerEvent: {}
+[13.153986] (-) TimerEvent: {}
+[13.254628] (-) TimerEvent: {}
+[13.355508] (-) TimerEvent: {}
+[13.456086] (-) TimerEvent: {}
+[13.557790] (-) TimerEvent: {}
+[13.658893] (-) TimerEvent: {}
+[13.760340] (-) TimerEvent: {}
+[13.861712] (-) TimerEvent: {}
+[13.962399] (-) TimerEvent: {}
+[14.063080] (-) TimerEvent: {}
+[14.163758] (-) TimerEvent: {}
+[14.264584] (-) TimerEvent: {}
+[14.365207] (-) TimerEvent: {}
+[14.465938] (-) TimerEvent: {}
+[14.566592] (-) TimerEvent: {}
+[14.668137] (-) TimerEvent: {}
+[14.770987] (-) TimerEvent: {}
+[14.873079] (-) TimerEvent: {}
+[14.974342] (-) TimerEvent: {}
+[15.075636] (-) TimerEvent: {}
+[15.177474] (-) TimerEvent: {}
+[15.278659] (-) TimerEvent: {}
+[15.382304] (-) TimerEvent: {}
+[15.483757] (-) TimerEvent: {}
+[15.597825] (-) TimerEvent: {}
+[15.698723] (-) TimerEvent: {}
+[15.780561] (demo_cpp_service) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable turtle_control\x1b[0m\n'}
+[15.799219] (-) TimerEvent: {}
+[15.899880] (-) TimerEvent: {}
+[16.000717] (-) TimerEvent: {}
+[16.102172] (-) TimerEvent: {}
+[16.204074] (-) TimerEvent: {}
+[16.305083] (-) TimerEvent: {}
+[16.406028] (-) TimerEvent: {}
+[16.508591] (-) TimerEvent: {}
+[16.610112] (-) TimerEvent: {}
+[16.711508] (-) TimerEvent: {}
+[16.814021] (-) TimerEvent: {}
+[16.915475] (-) TimerEvent: {}
+[17.016667] (-) TimerEvent: {}
+[17.118567] (-) TimerEvent: {}
+[17.220733] (-) TimerEvent: {}
+[17.322214] (-) TimerEvent: {}
+[17.422816] (-) TimerEvent: {}
+[17.523475] (-) TimerEvent: {}
+[17.624741] (-) TimerEvent: {}
+[17.720527] (demo_cpp_service) StdoutLine: {'line': b'[100%] Built target turtle_control\n'}
+[17.725343] (-) TimerEvent: {}
+[17.742696] (demo_cpp_service) CommandEnded: {'returncode': 0}
+[17.763058] (demo_cpp_service) JobProgress: {'identifier': 'demo_cpp_service', 'progress': 'install'}
+[17.763957] (demo_cpp_service) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service'], 'cwd': '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'tjk'), ('LC_TIME', 'en_HK.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tjk'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/tjk/chapt4'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1599'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1922'), ('BUNDLED_DEBUGPY_PATH', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '4557'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tjk'), ('JOURNAL_STREAM', '8:22955'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tjk'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1757,unix/ubuntu:/tmp/.ICE-unix/1757'), ('INVOCATION_ID', 'dba67779572a495eb91e113c1814135c'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_HK.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/5f994b63_9d3a_49cc_b583_624648371c01'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-60220dc36b116328.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/tjk/.config/Code/User/workspaceStorage/62bbd77cd10c3dc88018b1d033a1efe7/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_HK.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.0Y90M3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-1740e86139.sock'), ('GNOME_TERMINAL_SERVICE', ':1.257'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_HK.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_HK.UTF-8'), ('LC_IDENTIFICATION', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=644d84662fc639e27460eb6869c0e772'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_HK.UTF-8'), ('LC_PAPER', 'en_HK.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble')]), 'shell': False}
+[17.782715] (demo_cpp_service) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[17.795663] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control\n'}
+[17.799912] (demo_cpp_service) StdoutLine: {'line': b'-- Set runtime path of "/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control" to ""\n'}
+[17.809879] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/patrol_client\n'}
+[17.810108] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service\n'}
+[17.810607] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service\n'}
+[17.810659] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh\n'}
+[17.810704] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv\n'}
+[17.810742] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh\n'}
+[17.810777] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv\n'}
+[17.810813] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash\n'}
+[17.810847] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh\n'}
+[17.810882] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh\n'}
+[17.810918] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv\n'}
+[17.810986] (demo_cpp_service) StdoutLine: {'line': b'-- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv\n'}
+[17.811121] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service\n'}
+[17.811177] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake\n'}
+[17.811215] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake\n'}
+[17.811253] (demo_cpp_service) StdoutLine: {'line': b'-- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml\n'}
+[17.813170] (demo_cpp_service) CommandEnded: {'returncode': 0}
+[17.825484] (-) TimerEvent: {}
+[17.850988] (demo_cpp_service) JobEnded: {'identifier': 'demo_cpp_service', 'rc': 0}
+[17.851820] (-) EventReactorShutdown: {}

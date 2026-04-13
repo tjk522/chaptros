@@ -1,0 +1,26 @@
+[0.465s] Invoking command in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service': PYTHONPATH=/home/tjk/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data
+[0.660s] running egg_info
+[0.661s] writing ../../build/demo_python_service/demo_python_service.egg-info/PKG-INFO
+[0.673s] writing dependency_links to ../../build/demo_python_service/demo_python_service.egg-info/dependency_links.txt
+[0.674s] writing entry points to ../../build/demo_python_service/demo_python_service.egg-info/entry_points.txt
+[0.674s] writing requirements to ../../build/demo_python_service/demo_python_service.egg-info/requires.txt
+[0.674s] writing top-level names to ../../build/demo_python_service/demo_python_service.egg-info/top_level.txt
+[0.681s] reading manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.681s] adding license file 'LICENSE'
+[0.682s] writing manifest file '../../build/demo_python_service/demo_python_service.egg-info/SOURCES.txt'
+[0.682s] running build
+[0.682s] running build_py
+[0.683s] copying demo_python_service/face_detect_node.py -> /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build/lib/demo_python_service
+[0.683s] running install
+[0.684s] running install_lib
+[0.685s] copying /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build/lib/demo_python_service/face_detect_node.py -> /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service
+[0.686s] byte-compiling /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service/face_detect_node.py to face_detect_node.cpython-310.pyc
+[0.688s] running install_data
+[0.688s] running install_egg_info
+[0.691s] removing '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info' (and everything under it)
+[0.692s] Copying ../../build/demo_python_service/demo_python_service.egg-info to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages/demo_python_service-0.0.0-py3.10.egg-info
+[0.695s] running install_scripts
+[0.724s] Installing face_detect_node script to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service
+[0.725s] Installing learn_face_detect script to /home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/demo_python_service
+[0.725s] writing list of installed files to '/home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log'
+[0.789s] Invoked command in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service' returned '0': PYTHONPATH=/home/tjk/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data

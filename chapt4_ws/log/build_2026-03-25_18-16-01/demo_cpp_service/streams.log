@@ -1,0 +1,28 @@
+[0.039s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.141s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[0.165s] [ 25%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[0.191s] [ 75%] Built target patrol_client
+[14.352s] [100%] [32m[1mLinking CXX executable turtle_control[0m
+[16.768s] [100%] Built target turtle_control
+[16.801s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[16.827s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[16.868s] -- Install configuration: ""
+[16.884s] -- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[16.889s] -- Set runtime path of "/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control" to ""
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/patrol_client
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[16.890s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[16.891s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[16.891s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[16.891s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[16.891s] -- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[16.904s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[16.905s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[16.905s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[16.905s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[16.908s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service

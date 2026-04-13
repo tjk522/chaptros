@@ -1,0 +1,32 @@
+[0.022s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.351s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.820s] -- Found chapt4_interfaces: 0.0.0 (/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[0.971s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.981s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.005s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.039s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.075s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.231s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[1.316s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.328s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.498s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.651s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[1.732s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.865s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.865s] -- Configured cppcheck include dirs: 
+[1.865s] -- Configured cppcheck exclude dirs and/or files: 
+[1.865s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.866s] -- Added test 'lint_cmake' to check CMake code style
+[1.867s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.868s] -- Added test 'uncrustify' to check C / C++ code style
+[1.868s] -- Configured uncrustify additional arguments: 
+[1.868s] -- Added test 'xmllint' to check XML markup files
+[1.881s] -- Configuring done
+[1.992s] -- Generating done
+[2.008s] -- Build files have been written to: /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[2.036s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[2.036s] [35m[1mConsolidate compiler generated dependencies of target patrol_client[0m
+[2.058s] [ 75%] Built target turtle_control
+[2.058s] [ 75%] [32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o[0m
+[7.667s] [100%] [32m[1mLinking CXX executable patrol_client[0m
+[8.505s] [100%] Built target patrol_client

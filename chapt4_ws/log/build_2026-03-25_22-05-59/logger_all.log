@@ -1,0 +1,263 @@
+[2.377s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[2.377s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7918d700fc10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7918d700f550>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7918d700f550>>)
+[4.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[4.841s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[4.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[4.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[4.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[4.842s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[4.842s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tjk/chapt4/chapt4_ws'
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[4.842s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[4.923s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[4.924s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[4.925s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[4.925s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[4.925s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[4.925s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[4.926s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[4.927s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore'
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ignore_ament_install'
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_pkg']
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_pkg'
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['colcon_meta']
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'colcon_meta'
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extensions ['ros']
+[4.935s] Level 1:colcon.colcon_core.package_identification:_identify(src/chapt4_interfaces) by extension 'ros'
+[4.950s] DEBUG:colcon.colcon_core.package_identification:Package 'src/chapt4_interfaces' with type 'ros.ament_cmake' and name 'chapt4_interfaces'
+[4.950s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extensions ['ignore', 'ignore_ament_install']
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extension 'ignore'
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extension 'ignore_ament_install'
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extensions ['colcon_pkg']
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extension 'colcon_pkg'
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extensions ['colcon_meta']
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extension 'colcon_meta'
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extensions ['ros']
+[4.951s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_cpp_service) by extension 'ros'
+[4.960s] DEBUG:colcon.colcon_core.package_identification:Package 'src/demo_cpp_service' with type 'ros.ament_cmake' and name 'demo_cpp_service'
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extensions ['ignore', 'ignore_ament_install']
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extension 'ignore'
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extension 'ignore_ament_install'
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extensions ['colcon_pkg']
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extension 'colcon_pkg'
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extensions ['colcon_meta']
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extension 'colcon_meta'
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extensions ['ros']
+[4.970s] Level 1:colcon.colcon_core.package_identification:_identify(src/demo_python_service) by extension 'ros'
+[4.983s] DEBUG:colcon.colcon_core.package_identification:Package 'src/demo_python_service' with type 'ros.ament_python' and name 'demo_python_service'
+[4.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[4.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[4.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[4.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[4.984s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[5.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[5.115s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[5.150s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/tjk/chapt4/chapt4_ws/install
+[5.164s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 272 installed packages in /opt/ros/humble
+[5.166s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_args' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'chapt4_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[8.152s] DEBUG:colcon.colcon_core.verb:Building package 'chapt4_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces', 'merge_install': False, 'path': '/home/tjk/chapt4/chapt4_ws/src/chapt4_interfaces', 'symlink_install': False, 'test_result_base': None}
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_args' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_target' from command line to 'None'
+[8.152s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_clean_cache' from command line to 'False'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_clean_first' from command line to 'False'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'cmake_force_configure' from command line to 'False'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'ament_cmake_args' from command line to 'None'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'catkin_cmake_args' from command line to 'None'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_cpp_service' build argument 'catkin_skip_building_tests' from command line to 'False'
+[8.153s] DEBUG:colcon.colcon_core.verb:Building package 'demo_cpp_service' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service', 'merge_install': False, 'path': '/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service', 'symlink_install': False, 'test_result_base': None}
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_args' from command line to 'None'
+[8.153s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_target' from command line to 'None'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_clean_cache' from command line to 'False'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_clean_first' from command line to 'False'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'cmake_force_configure' from command line to 'False'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'ament_cmake_args' from command line to 'None'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'catkin_cmake_args' from command line to 'None'
+[8.154s] Level 5:colcon.colcon_core.verb:set package 'demo_python_service' build argument 'catkin_skip_building_tests' from command line to 'False'
+[8.154s] DEBUG:colcon.colcon_core.verb:Building package 'demo_python_service' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tjk/chapt4/chapt4_ws/build/demo_python_service', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tjk/chapt4/chapt4_ws/install/demo_python_service', 'merge_install': False, 'path': '/home/tjk/chapt4/chapt4_ws/src/demo_python_service', 'symlink_install': False, 'test_result_base': None}
+[8.154s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[8.155s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[8.156s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tjk/chapt4/chapt4_ws/src/chapt4_interfaces' with build type 'ament_cmake'
+[8.156s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tjk/chapt4/chapt4_ws/src/chapt4_interfaces'
+[8.237s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[8.237s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[8.237s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[8.359s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces -- -j8 -l8
+[11.383s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces -- -j8 -l8
+[11.435s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces
+[11.945s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[11.946s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/chapt4_interfaces
+[12.124s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces' for CMake module files
+[12.125s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces' for CMake config files
+[12.130s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[12.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[12.167s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[12.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[12.203s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib'
+[12.203s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[12.204s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[12.204s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[12.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[12.206s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/bin'
+[12.206s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[12.206s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.10/site-packages'
+[12.206s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/bin'
+[12.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[12.211s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[12.212s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[12.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[12.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[12.279s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[12.280s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(chapt4_interfaces)
+[12.281s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces' for CMake module files
+[12.281s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces' for CMake config files
+[12.281s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'cmake_prefix_path')
+[12.282s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.ps1'
+[12.282s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.dsv'
+[12.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/cmake_prefix_path.sh'
+[12.283s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib'
+[12.283s] Level 1:colcon.colcon_core.shell:create_environment_hook('chapt4_interfaces', 'ld_library_path_lib')
+[12.283s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.ps1'
+[12.284s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.dsv'
+[12.284s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/hook/ld_library_path_lib.sh'
+[12.285s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/bin'
+[12.285s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/pkgconfig/chapt4_interfaces.pc'
+[12.285s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib/python3.10/site-packages'
+[12.285s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/bin'
+[12.285s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.ps1'
+[12.286s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.dsv'
+[12.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.sh'
+[12.287s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.bash'
+[12.288s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/package.zsh'
+[12.288s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/colcon-core/packages/chapt4_interfaces)
+[12.289s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service' with build type 'ament_cmake'
+[12.289s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service'
+[12.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.289s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.293s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service' with build type 'ament_python'
+[12.294s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_python_service', 'ament_prefix_path')
+[12.295s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/ament_prefix_path.ps1'
+[12.324s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/ament_prefix_path.dsv'
+[12.325s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/ament_prefix_path.sh'
+[12.326s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.326s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.692s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service'
+[12.692s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[12.692s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[12.751s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[14.137s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service PYTHONPATH=/home/tjk/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data
+[14.493s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service' for CMake module files
+[14.494s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tjk/chapt4/chapt4_ws/src/demo_python_service' returned '0': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service PYTHONPATH=/home/tjk/chapt4/chapt4_ws/build/demo_python_service/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_service build --build-base /home/tjk/chapt4/chapt4_ws/build/demo_python_service/build install --record /home/tjk/chapt4/chapt4_ws/build/demo_python_service/install.log --single-version-externally-managed install_data
+[14.494s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service' for CMake config files
+[14.495s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib'
+[14.495s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/bin'
+[14.495s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/pkgconfig/demo_python_service.pc'
+[14.495s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/lib/python3.10/site-packages'
+[14.495s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_python_service', 'pythonpath')
+[14.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/pythonpath.ps1'
+[14.496s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/pythonpath.dsv'
+[14.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/hook/pythonpath.sh'
+[14.498s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/bin'
+[14.498s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_python_service)
+[14.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/package.ps1'
+[14.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/package.dsv'
+[14.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/package.sh'
+[14.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/package.bash'
+[14.500s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/demo_python_service/package.zsh'
+[14.500s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tjk/chapt4/chapt4_ws/install/demo_python_service/share/colcon-core/packages/demo_python_service)
+[22.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[22.425s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[22.675s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_cpp_service)
+[22.676s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service' for CMake module files
+[22.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[22.681s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service' for CMake config files
+[22.687s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_cpp_service', 'cmake_prefix_path')
+[22.687s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.ps1'
+[22.840s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.dsv'
+[22.841s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.sh'
+[22.842s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib'
+[22.842s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/bin'
+[22.842s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/pkgconfig/demo_cpp_service.pc'
+[22.842s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/python3.10/site-packages'
+[22.842s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/bin'
+[22.843s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.ps1'
+[22.844s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv'
+[22.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.sh'
+[22.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.bash'
+[22.846s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.zsh'
+[22.885s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/colcon-core/packages/demo_cpp_service)
+[22.885s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(demo_cpp_service)
+[22.886s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service' for CMake module files
+[22.886s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service' for CMake config files
+[22.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('demo_cpp_service', 'cmake_prefix_path')
+[22.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.ps1'
+[22.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.dsv'
+[22.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/hook/cmake_prefix_path.sh'
+[22.888s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib'
+[22.888s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/bin'
+[22.888s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/pkgconfig/demo_cpp_service.pc'
+[22.888s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/python3.10/site-packages'
+[22.888s] Level 1:colcon.colcon_core.environment:checking '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/bin'
+[22.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.ps1'
+[22.889s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv'
+[22.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.sh'
+[22.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.bash'
+[22.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.zsh'
+[22.891s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/colcon-core/packages/demo_cpp_service)
+[22.891s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[22.892s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[22.892s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[22.892s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[23.308s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[23.308s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[23.308s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[23.354s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[23.355s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tjk/chapt4/chapt4_ws/install/local_setup.ps1'
+[23.427s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tjk/chapt4/chapt4_ws/install/_local_setup_util_ps1.py'
+[23.461s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tjk/chapt4/chapt4_ws/install/setup.ps1'
+[23.471s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tjk/chapt4/chapt4_ws/install/local_setup.sh'
+[23.473s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tjk/chapt4/chapt4_ws/install/_local_setup_util_sh.py'
+[23.473s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tjk/chapt4/chapt4_ws/install/setup.sh'
+[23.475s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tjk/chapt4/chapt4_ws/install/local_setup.bash'
+[23.486s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tjk/chapt4/chapt4_ws/install/setup.bash'
+[23.489s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tjk/chapt4/chapt4_ws/install/local_setup.zsh'
+[23.509s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tjk/chapt4/chapt4_ws/install/setup.zsh'

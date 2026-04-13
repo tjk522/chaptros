@@ -1,0 +1,103 @@
+[0.260s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.431s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.760s] -- Found chapt4_interfaces: 0.0.0 (/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[0.867s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.871s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.884s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.902s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.916s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.051s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[1.138s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.152s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.336s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.474s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[1.550s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.635s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.635s] -- Configured cppcheck include dirs: 
+[1.635s] -- Configured cppcheck exclude dirs and/or files: 
+[1.635s] -- Added test 'lint_cmake' to check CMake code style
+[1.636s] -- Added test 'uncrustify' to check C / C++ code style
+[1.636s] -- Configured uncrustify additional arguments: 
+[1.636s] -- Added test 'xmllint' to check XML markup files
+[1.637s] -- Configuring done
+[1.688s] -- Generating done
+[1.699s] -- Build files have been written to: /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[1.730s] [ 25%] [32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o[0m
+[1.734s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[1.752s] [ 75%] Built target turtle_control
+[4.238s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:[m[K In constructor ‘[01m[KPatrolClient::PatrolClient()[m[K’:
+[4.239s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:15:51:[m[K [01;35m[Kwarning: [m[Kparameter declaration before lambda trailing return type only optional with ‘[01m[K-std=c++2b[m[K’ or ‘[01m[K-std=gnu++2b[m[K’
+[4.239s]    15 |             timer_=this->create_wall_timer(10s,[&][01;35m[K->[m[Kvoid{
+[4.239s]       |                                                   [01;35m[K^~[m[K
+[4.245s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.245s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.245s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.245s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.246s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.246s]                  from [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:1[m[K:
+[4.247s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:[m[K In lambda function:
+[4.247s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:29:48:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[4.247s]    29 |                 RCLCPP_INFO(this->get_logger(),[01;35m[K"准备好目标点%d,%d"[m[K,[32m[Krequest->target_x[m[K,request->target_y);
+[4.247s]       |                                                [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K [32m[K~~~~~~~~~~~~~~~~~[m[K
+[4.247s]       |                                                                             [32m[K|[m[K
+[4.247s]       |                                                                             [32m[Kdouble[m[K
+[4.247s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:29:62:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[4.247s]    29 |                 RCLCPP_INFO(this->get_logger(),"准备好目标点[01;36m[K%d[m[K,%d",request->target_x,request->target_y);
+[4.247s]       |                                                             [01;36m[K~^[m[K
+[4.247s]       |                                                              [01;36m[K|[m[K
+[4.247s]       |                                                              [01;36m[Kint[m[K
+[4.247s]       |                                                             [32m[K%f[m[K
+[4.247s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[4.247s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[4.248s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[4.248s]                  from [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:1[m[K:
+[4.248s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:29:48:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[4.248s]    29 |                 RCLCPP_INFO(this->get_logger(),[01;35m[K"准备好目标点%d,%d"[m[K,request->target_x,[32m[Krequest->target_y[m[K);
+[4.248s]       |                                                [01;35m[K^~~~~~~~~~~~~~~~~~~[m[K                   [32m[K~~~~~~~~~~~~~~~~~[m[K
+[4.248s]       |                                                                                               [32m[K|[m[K
+[4.249s]       |                                                                                               [32m[Kdouble[m[K
+[4.249s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:29:65:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[4.249s]    29 |                 RCLCPP_INFO(this->get_logger(),"准备好目标点%d,[01;36m[K%d[m[K",request->target_x,request->target_y);
+[4.249s]       |                                                                [01;36m[K~^[m[K
+[4.249s]       |                                                                 [01;36m[K|[m[K
+[4.249s]       |                                                                 [01;36m[Kint[m[K
+[4.249s]       |                                                                [32m[K%f[m[K
+[5.184s] In file included from [01m[K/usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33[m[K,
+[5.184s]                  from [01m[K/usr/include/c++/11/bits/allocator.h:46[m[K,
+[5.184s]                  from [01m[K/usr/include/c++/11/memory:64[m[K,
+[5.185s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+[5.185s]                  from [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:1[m[K:
+[5.185s] /usr/include/c++/11/ext/new_allocator.h: In instantiation of ‘[01m[Kvoid __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = PatrolClient; _Args = {const char (&)[15]}; _Tp = PatrolClient][m[K’:
+[5.185s] [01m[K/usr/include/c++/11/bits/alloc_traits.h:516:17:[m[K   required from ‘[01m[Kstatic void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = PatrolClient; _Args = {const char (&)[15]}; _Tp = PatrolClient; std::allocator_traits<std::allocator<_Tp1> >::allocator_type = std::allocator<PatrolClient>][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:519:39:[m[K   required from ‘[01m[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::_Sp_counted_ptr_inplace(_Alloc, _Args&& ...) [with _Args = {const char (&)[15]}; _Tp = PatrolClient; _Alloc = std::allocator<PatrolClient>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:650:16:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::__shared_count(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [with _Tp = PatrolClient; _Alloc = std::allocator<PatrolClient>; _Args = {const char (&)[15]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1342:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::__shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<PatrolClient>; _Args = {const char (&)[15]}; _Tp = PatrolClient; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:409:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<PatrolClient>; _Args = {const char (&)[15]}; _Tp = PatrolClient][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:862:14:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::allocate_shared(const _Alloc&, _Args&& ...) [with _Tp = PatrolClient; _Alloc = std::allocator<PatrolClient>; _Args = {const char (&)[15]}][m[K’
+[5.185s] [01m[K/usr/include/c++/11/bits/shared_ptr.h:878:39:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::make_shared(_Args&& ...) [with _Tp = PatrolClient; _Args = {const char (&)[15]}][m[K’
+[5.185s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:59:47:[m[K   required from here
+[5.186s] [01m[K/usr/include/c++/11/ext/new_allocator.h:162:11:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KPatrolClient::PatrolClient(const char [15])[m[K’
+[5.186s]   162 |         { [01;31m[K::new((void *)__p) _Up(std::forward<_Args>(__args)...)[m[K; }
+[5.186s]       |           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.186s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:11:9:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KPatrolClient::PatrolClient()[m[K’
+[5.186s]    11 |         [01;36m[KPatrolClient[m[K():Node("turtle_controller")
+[5.186s]       |         [01;36m[K^~~~~~~~~~~~[m[K
+[5.187s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:11:9:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[5.400s] gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76：CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] 错误 1
+[5.400s] gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/patrol_client.dir/all] 错误 2
+[5.400s] gmake: *** [Makefile:146：all] 错误 2
+[5.403s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': AMENT_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8

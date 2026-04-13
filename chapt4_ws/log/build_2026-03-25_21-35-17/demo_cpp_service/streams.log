@@ -1,0 +1,28 @@
+[0.028s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.089s] [35m[1mConsolidate compiler generated dependencies of target patrol_client[0m
+[0.114s] [ 50%] Built target turtle_control
+[0.115s] [ 75%] [32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o[0m
+[5.448s] [100%] [32m[1mLinking CXX executable patrol_client[0m
+[5.718s] [100%] Built target patrol_client
+[5.730s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[5.732s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[5.739s] -- Install configuration: ""
+[5.740s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/turtle_control
+[5.740s] -- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/patrol_client
+[5.741s] -- Set runtime path of "/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/lib/demo_cpp_service/patrol_client" to ""
+[5.741s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/package_run_dependencies/demo_cpp_service
+[5.741s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/parent_prefix_path/demo_cpp_service
+[5.741s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.sh
+[5.741s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/ament_prefix_path.dsv
+[5.741s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.sh
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/environment/path.dsv
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.bash
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.sh
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.zsh
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/local_setup.dsv
+[5.742s] -- Installing: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.dsv
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/ament_index/resource_index/packages/demo_cpp_service
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig.cmake
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/cmake/demo_cpp_serviceConfig-version.cmake
+[5.742s] -- Up-to-date: /home/tjk/chapt4/chapt4_ws/install/demo_cpp_service/share/demo_cpp_service/package.xml
+[5.748s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces:/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --install /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service

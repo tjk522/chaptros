@@ -1,0 +1,14 @@
+[0.013s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.065s] [35m[1mConsolidate compiler generated dependencies of target turtle_control[0m
+[0.089s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[2.498s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:[m[K In lambda function:
+[2.498s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:31:51:[m[K [01;31m[Kerror: [m[K‘[01m[KSUCCESS[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+[2.498s]    31 |             response -> result = Patrol::Request::[01;31m[KSUCCESS[m[K;
+[2.498s]       |                                                   [01;31m[K^~~~~~~[m[K
+[2.498s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:33:51:[m[K [01;31m[Kerror: [m[K‘[01m[KFAIL[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+[2.498s]    33 |             response -> result = Patrol::Request::[01;31m[KFAIL[m[K;
+[2.498s]       |                                                   [01;31m[K^~~~[m[K
+[4.676s] gmake[2]: *** [CMakeFiles/turtle_control.dir/build.make:76：CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o] 错误 1
+[4.677s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/turtle_control.dir/all] 错误 2
+[4.677s] gmake: *** [Makefile:146：all] 错误 2
+[4.679s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8

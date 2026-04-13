@@ -1,0 +1,19 @@
+[35m[1mConsolidate compiler generated dependencies of target patrol_client[0m
+[ 50%] Built target turtle_control
+[ 75%] [32mBuilding CXX object CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o[0m
+[01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:[m[K In member function ‘[01m[Kvoid PatrolClient::update_server_param_k(double)[m[K’:
+[01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:87:49:[m[K [01;31m[Kerror: [m[Kcannot convert ‘[01m[Krcl_interfaces::msg::Parameter_<std::allocator<void> >[m[K’ to ‘[01m[Kconst rclcpp::Parameter&[m[K’
+   87 |             auto response = this->set_parameter([01;31m[Kparam[m[K);
+      |                                                 [01;31m[K^~~~~[m[K
+      |                                                 [01;31m[K|[m[K
+      |                                                 [01;31m[Krcl_interfaces::msg::Parameter_<std::allocator<void> >[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/patrol_client.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:555:43:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Krcl_interfaces::msg::SetParametersResult rclcpp::Node::set_parameter(const rclcpp::Parameter&)[m[K’
+  555 |   set_parameter([01;36m[Kconst rclcpp::Parameter & parameter[m[K);
+      |                 [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/patrol_client.dir/build.make:76：CMakeFiles/patrol_client.dir/src/patrol_client.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:165：CMakeFiles/patrol_client.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

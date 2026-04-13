@@ -1,0 +1,10 @@
+[01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:[m[K In lambda function:
+[01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:31:51:[m[K [01;31m[Kerror: [m[K‘[01m[KSUCCESS[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+   31 |             response -> result = Patrol::Request::[01;31m[KSUCCESS[m[K;
+      |                                                   [01;31m[K^~~~~~~[m[K
+[01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:33:51:[m[K [01;31m[Kerror: [m[K‘[01m[KFAIL[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+   33 |             response -> result = Patrol::Request::[01;31m[KFAIL[m[K;
+      |                                                   [01;31m[K^~~~[m[K
+gmake[2]: *** [CMakeFiles/turtle_control.dir/build.make:76：CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/turtle_control.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

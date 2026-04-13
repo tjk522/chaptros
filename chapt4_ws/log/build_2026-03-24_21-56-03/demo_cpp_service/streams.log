@@ -1,0 +1,38 @@
+[0.020s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake /home/tjk/chapt4/chapt4_ws/src/demo_cpp_service -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service
+[0.037s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.235s] -- Found chapt4_interfaces: 0.0.0 (/home/tjk/chapt4/chapt4_ws/install/chapt4_interfaces/share/chapt4_interfaces/cmake)
+[0.265s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.267s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.274s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.282s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.293s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.363s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.388s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.389s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.503s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.537s] -- Found turtlesim: 1.4.3 (/opt/ros/humble/share/turtlesim/cmake)
+[0.574s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.651s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.652s] -- Configured cppcheck include dirs: 
+[0.652s] -- Configured cppcheck exclude dirs and/or files: 
+[0.652s] -- Added test 'lint_cmake' to check CMake code style
+[0.654s] -- Added test 'uncrustify' to check C / C++ code style
+[0.654s] -- Configured uncrustify additional arguments: 
+[0.654s] -- Added test 'xmllint' to check XML markup files
+[0.656s] -- Configuring done
+[0.667s] -- Generating done
+[0.673s] -- Build files have been written to: /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service
+[0.682s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake /home/tjk/chapt4/chapt4_ws/src/demo_cpp_service -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt4/chapt4_ws/install/demo_cpp_service
+[0.686s] Invoking command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
+[0.769s] [ 50%] [32mBuilding CXX object CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o[0m
+[2.992s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:[m[K In lambda function:
+[2.992s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:31:51:[m[K [01;31m[Kerror: [m[K‘[01m[KSUCESS[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+[2.992s]    31 |             response -> result = Patrol::Request::[01;31m[KSUCESS[m[K;
+[2.992s]       |                                                   [01;31m[K^~~~~~[m[K
+[2.992s] [01m[K/home/tjk/chapt4/chapt4_ws/src/demo_cpp_service/src/turtle_control.cpp:33:51:[m[K [01;31m[Kerror: [m[K‘[01m[KFAIL[m[K’ is not a member of ‘[01m[Kchapt4_interfaces::srv::Patrol::Request[m[K’ {aka ‘[01m[Kchapt4_interfaces::srv::Patrol_Request_<std::allocator<void> >[m[K’}
+[2.992s]    33 |             response -> result = Patrol::Request::[01;31m[KFAIL[m[K;
+[2.992s]       |                                                   [01;31m[K^~~~[m[K
+[5.325s] gmake[2]: *** [CMakeFiles/turtle_control.dir/build.make:76：CMakeFiles/turtle_control.dir/src/turtle_control.cpp.o] 错误 1
+[5.325s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/turtle_control.dir/all] 错误 2
+[5.325s] gmake: *** [Makefile:146：all] 错误 2
+[5.329s] Invoked command in '/home/tjk/chapt4/chapt4_ws/build/demo_cpp_service' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tjk/chapt4/chapt4_ws/install/demo_python_service:/opt/ros/humble /usr/bin/cmake --build /home/tjk/chapt4/chapt4_ws/build/demo_cpp_service -- -j8 -l8
