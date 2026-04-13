@@ -1,0 +1,136 @@
+[0.000000] (-) TimerEvent: {}
+[0.000129] (demo_cpp_tf) JobQueued: {'identifier': 'demo_cpp_tf', 'dependencies': OrderedDict()}
+[0.000168] (demo_python_tf) JobQueued: {'identifier': 'demo_python_tf', 'dependencies': OrderedDict()}
+[0.000181] (demo_cpp_tf) JobStarted: {'identifier': 'demo_cpp_tf'}
+[0.014179] (demo_python_tf) JobStarted: {'identifier': 'demo_python_tf'}
+[0.029990] (demo_cpp_tf) JobProgress: {'identifier': 'demo_cpp_tf', 'progress': 'cmake'}
+[0.034707] (demo_cpp_tf) Command: {'cmd': ['/usr/bin/cmake', '/home/tjk/chapt5/chapt5_ws/src/demo_cpp_tf', '-DCMAKE_INSTALL_PREFIX=/home/tjk/chapt5/chapt5_ws/install/demo_cpp_tf'], 'cwd': '/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf', 'env': OrderedDict([('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:en'), ('USER', 'tjk'), ('LC_TIME', 'en_HK.UTF-8'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/tjk'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/tjk/chapt5/chapt5_ws/src'), ('TERM_PROGRAM_VERSION', '1.111.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '1691'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '1845'), ('BUNDLED_DEBUGPY_PATH', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a2f853f4230d6cf3093c7cb69d61cf9'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '221118'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'tjk'), ('JOURNAL_STREAM', '8:18264'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'tjk'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/tjk/.local/bin:/opt/ros/humble/bin:/home/tjk/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/ubuntu:@/tmp/.ICE-unix/1845,unix/ubuntu:/tmp/.ICE-unix/1845'), ('INVOCATION_ID', '726c8aa2547f41dabe351b681f15ac79'), ('PAPERSIZE', 'a4'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'en_HK.UTF-8'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-02b2c3526637ab95.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PYTHONSTARTUP', '/home/tjk/.config/Code/User/workspaceStorage/ad630a49db80f397ad617c144164f1cf/ms-python.python/pythonrc.py'), ('LC_TELEPHONE', 'en_HK.UTF-8'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.91SHN3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-8d4913720c.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'en_HK.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'en_HK.UTF-8'), ('LC_IDENTIFICATION', 'en_HK.UTF-8'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=6a2f853f4230d6cf3093c7cb69d61cf9'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'en_HK.UTF-8'), ('LC_PAPER', 'en_HK.UTF-8'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099902] (-) TimerEvent: {}
+[0.213171] (-) TimerEvent: {}
+[0.313897] (-) TimerEvent: {}
+[0.415348] (-) TimerEvent: {}
+[0.517129] (-) TimerEvent: {}
+[0.617777] (-) TimerEvent: {}
+[0.718893] (-) TimerEvent: {}
+[0.819501] (-) TimerEvent: {}
+[0.920282] (-) TimerEvent: {}
+[1.021333] (-) TimerEvent: {}
+[1.122424] (-) TimerEvent: {}
+[1.224170] (-) TimerEvent: {}
+[1.326939] (-) TimerEvent: {}
+[1.428110] (-) TimerEvent: {}
+[1.445263] (demo_cpp_tf) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.528641] (-) TimerEvent: {}
+[1.629374] (-) TimerEvent: {}
+[1.730026] (-) TimerEvent: {}
+[1.828165] (demo_python_tf) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/demo_python_tf', 'build', '--build-base', '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build', 'install', '--record', '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/tjk/chapt5/chapt5_ws/src/demo_python_tf', 'env': {'PYTHON_BASIC_REPL': '1', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'zh_CN:en', 'USER': 'tjk', 'LC_TIME': 'en_HK.UTF-8', 'XDG_SESSION_TYPE': 'wayland', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/tjk', 'CHROME_DESKTOP': 'code.desktop', 'OLDPWD': '/home/tjk/chapt5/chapt5_ws/src', 'TERM_PROGRAM_VERSION': '1.111.0', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/code.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'LC_MONETARY': 'en_HK.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '1691', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '1845', 'BUNDLED_DEBUGPY_PATH': '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/libs/debugpy', 'IM_CONFIG_CHECK_ENV': '1', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=6a2f853f4230d6cf3093c7cb69d61cf9', 'COLORTERM': 'truecolor', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '221118', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'tjk', 'JOURNAL_STREAM': '8:18264', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'tjk', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/tjk/.local/bin:/opt/ros/humble/bin:/home/tjk/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/root/myenv:/root/myenv:/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/bundled/scripts/noConfigScripts', 'SESSION_MANAGER': 'local/ubuntu:@/tmp/.ICE-unix/1845,unix/ubuntu:/tmp/.ICE-unix/1845', 'INVOCATION_ID': '726c8aa2547f41dabe351b681f15ac79', 'PAPERSIZE': 'a4', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_HK.UTF-8', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'wayland', 'DISPLAY': ':0', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/tjk/.vscode/extensions/ms-python.debugpy-2025.18.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-02b2c3526637ab95.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/tjk/.config/Code/User/workspaceStorage/ad630a49db80f397ad617c144164f1cf/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'en_HK.UTF-8', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.91SHN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-8d4913720c.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'en_HK.UTF-8', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'en_HK.UTF-8', 'LC_IDENTIFICATION': 'en_HK.UTF-8', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=6a2f853f4230d6cf3093c7cb69d61cf9', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'en_HK.UTF-8', 'LC_PAPER': 'en_HK.UTF-8', 'COLCON': '1'}, 'shell': False}
+[1.830094] (-) TimerEvent: {}
+[1.930830] (-) TimerEvent: {}
+[2.011201] (demo_cpp_tf) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[2.031053] (-) TimerEvent: {}
+[2.069660] (demo_python_tf) StdoutLine: {'line': b'running egg_info\n'}
+[2.070093] (demo_python_tf) StdoutLine: {'line': b'writing ../../build/demo_python_tf/demo_python_tf.egg-info/PKG-INFO\n'}
+[2.070441] (demo_python_tf) StdoutLine: {'line': b'writing dependency_links to ../../build/demo_python_tf/demo_python_tf.egg-info/dependency_links.txt\n'}
+[2.070709] (demo_python_tf) StdoutLine: {'line': b'writing entry points to ../../build/demo_python_tf/demo_python_tf.egg-info/entry_points.txt\n'}
+[2.071030] (demo_python_tf) StdoutLine: {'line': b'writing requirements to ../../build/demo_python_tf/demo_python_tf.egg-info/requires.txt\n'}
+[2.071149] (demo_python_tf) StdoutLine: {'line': b'writing top-level names to ../../build/demo_python_tf/demo_python_tf.egg-info/top_level.txt\n'}
+[2.073383] (demo_python_tf) StdoutLine: {'line': b"reading manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'\n"}
+[2.093836] (demo_python_tf) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[2.094292] (demo_python_tf) StdoutLine: {'line': b"writing manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'\n"}
+[2.094609] (demo_python_tf) StdoutLine: {'line': b'running build\n'}
+[2.094738] (demo_python_tf) StdoutLine: {'line': b'running build_py\n'}
+[2.094896] (demo_python_tf) StdoutLine: {'line': b'running install\n'}
+[2.095142] (demo_python_tf) StdoutLine: {'line': b'running install_lib\n'}
+[2.096055] (demo_python_tf) StdoutLine: {'line': b'running install_data\n'}
+[2.096271] (demo_python_tf) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.097405] (demo_python_tf) StdoutLine: {'line': b"removing '/home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[2.097705] (demo_python_tf) StdoutLine: {'line': b'Copying ../../build/demo_python_tf/demo_python_tf.egg-info to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf-0.0.0-py3.10.egg-info\n'}
+[2.120303] (demo_python_tf) StdoutLine: {'line': b'running install_scripts\n'}
+[2.121772] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.131241] (-) TimerEvent: {}
+[2.137322] (demo_python_tf) StdoutLine: {'line': b'Installing dynamic_tf_broadcaster script to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf\n'}
+[2.137688] (demo_python_tf) StdoutLine: {'line': b'Installing static_tf_broadcaster script to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf\n'}
+[2.138414] (demo_python_tf) StdoutLine: {'line': b'Installing tf_listener script to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf\n'}
+[2.138537] (demo_python_tf) StdoutLine: {'line': b"writing list of installed files to '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/install.log'\n"}
+[2.166549] (demo_python_tf) CommandEnded: {'returncode': 0}
+[2.232248] (-) TimerEvent: {}
+[2.313799] (demo_python_tf) JobEnded: {'identifier': 'demo_python_tf', 'rc': 0}
+[2.332644] (-) TimerEvent: {}
+[2.411689] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.419527] (demo_cpp_tf) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.420486] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.432939] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.433248] (-) TimerEvent: {}
+[2.439596] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.533874] (-) TimerEvent: {}
+[2.542018] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.549433] (demo_cpp_tf) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.550620] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.550763] (demo_cpp_tf) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.634065] (-) TimerEvent: {}
+[2.655441] (demo_cpp_tf) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.734511] (-) TimerEvent: {}
+[2.835844] (-) TimerEvent: {}
+[2.923788] (demo_cpp_tf) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.935945] (-) TimerEvent: {}
+[3.036715] (-) TimerEvent: {}
+[3.137268] (-) TimerEvent: {}
+[3.184195] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.238069] (-) TimerEvent: {}
+[3.338992] (-) TimerEvent: {}
+[3.342784] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.373288] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.386414] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.437508] (demo_cpp_tf) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.439150] (-) TimerEvent: {}
+[3.516465] (demo_cpp_tf) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.539473] (-) TimerEvent: {}
+[3.640196] (-) TimerEvent: {}
+[3.671261] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.678847] (demo_cpp_tf) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.740327] (-) TimerEvent: {}
+[3.841047] (-) TimerEvent: {}
+[3.941868] (-) TimerEvent: {}
+[3.982587] (demo_cpp_tf) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.042538] (-) TimerEvent: {}
+[4.063359] (demo_cpp_tf) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[4.139150] (demo_cpp_tf) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[4.143023] (-) TimerEvent: {}
+[4.243465] (-) TimerEvent: {}
+[4.344179] (-) TimerEvent: {}
+[4.360743] (demo_cpp_tf) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[4.444520] (-) TimerEvent: {}
+[4.493819] (demo_cpp_tf) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[4.494191] (demo_cpp_tf) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[4.545549] (-) TimerEvent: {}
+[4.578694] (demo_cpp_tf) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[4.580416] (demo_cpp_tf) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[4.646015] (-) TimerEvent: {}
+[4.745230] (demo_cpp_tf) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[4.746593] (-) TimerEvent: {}
+[4.848041] (-) TimerEvent: {}
+[4.948598] (-) TimerEvent: {}
+[5.049382] (-) TimerEvent: {}
+[5.149812] (-) TimerEvent: {}
+[5.186281] (demo_cpp_tf) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:13 (find_package):\n'}
+[5.186831] (demo_cpp_tf) StderrLine: {'line': b'  By not providing "Findtf2_gemetry_msgs.cmake" in CMAKE_MODULE_PATH this\n'}
+[5.187291] (demo_cpp_tf) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[5.187743] (demo_cpp_tf) StderrLine: {'line': b'  "tf2_gemetry_msgs", but CMake did not find one.\n'}
+[5.188013] (demo_cpp_tf) StderrLine: {'line': b'\n'}
+[5.188105] (demo_cpp_tf) StderrLine: {'line': b'  Could not find a package configuration file provided by "tf2_gemetry_msgs"\n'}
+[5.188160] (demo_cpp_tf) StderrLine: {'line': b'  with any of the following names:\n'}
+[5.188209] (demo_cpp_tf) StderrLine: {'line': b'\n'}
+[5.188269] (demo_cpp_tf) StderrLine: {'line': b'    tf2_gemetry_msgsConfig.cmake\n'}
+[5.188313] (demo_cpp_tf) StderrLine: {'line': b'    tf2_gemetry_msgs-config.cmake\n'}
+[5.188377] (demo_cpp_tf) StderrLine: {'line': b'\n'}
+[5.188414] (demo_cpp_tf) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[5.188463] (demo_cpp_tf) StdoutLine: {'line': b'See also "/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf/CMakeFiles/CMakeOutput.log".\n'}
+[5.188502] (demo_cpp_tf) StderrLine: {'line': b'  Add the installation prefix of "tf2_gemetry_msgs" to CMAKE_PREFIX_PATH or\n'}
+[5.188541] (demo_cpp_tf) StderrLine: {'line': b'  set "tf2_gemetry_msgs_DIR" to a directory containing one of the above\n'}
+[5.188581] (demo_cpp_tf) StderrLine: {'line': b'  files.  If "tf2_gemetry_msgs" provides a separate development package or\n'}
+[5.188616] (demo_cpp_tf) StderrLine: {'line': b'  SDK, be sure it has been installed.\n'}
+[5.188650] (demo_cpp_tf) StderrLine: {'line': b'\n'}
+[5.188685] (demo_cpp_tf) StderrLine: {'line': b'\x1b[0m\n'}
+[5.196527] (demo_cpp_tf) CommandEnded: {'returncode': 1}
+[5.214099] (demo_cpp_tf) JobEnded: {'identifier': 'demo_cpp_tf', 'rc': 1}
+[5.225183] (-) EventReactorShutdown: {}

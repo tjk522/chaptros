@@ -1,0 +1,38 @@
+[1.677s] Invoking command in '/home/tjk/chapt5/chapt5_ws/src/demo_python_tf': PYTHONPATH=/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_tf build --build-base /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build install --record /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/install.log --single-version-externally-managed install_data
+[1.890s] running egg_info
+[1.890s] creating ../../build/demo_python_tf/demo_python_tf.egg-info
+[1.891s] writing ../../build/demo_python_tf/demo_python_tf.egg-info/PKG-INFO
+[1.891s] writing dependency_links to ../../build/demo_python_tf/demo_python_tf.egg-info/dependency_links.txt
+[1.891s] writing entry points to ../../build/demo_python_tf/demo_python_tf.egg-info/entry_points.txt
+[1.891s] writing requirements to ../../build/demo_python_tf/demo_python_tf.egg-info/requires.txt
+[1.892s] writing top-level names to ../../build/demo_python_tf/demo_python_tf.egg-info/top_level.txt
+[1.892s] writing manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'
+[1.892s] reading manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'
+[1.892s] adding license file 'LICENSE'
+[1.893s] writing manifest file '../../build/demo_python_tf/demo_python_tf.egg-info/SOURCES.txt'
+[1.893s] running build
+[1.893s] running build_py
+[1.893s] creating /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build
+[1.893s] creating /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib
+[1.893s] creating /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf
+[1.893s] copying demo_python_tf/__init__.py -> /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf
+[1.893s] copying demo_python_tf/static_tf_broadcaster.py -> /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf
+[1.893s] running install
+[1.894s] running install_lib
+[1.894s] creating /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf
+[1.894s] copying /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf/__init__.py -> /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf
+[1.894s] copying /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build/lib/demo_python_tf/static_tf_broadcaster.py -> /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf
+[1.894s] byte-compiling /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf/__init__.py to __init__.cpython-310.pyc
+[1.895s] byte-compiling /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf/static_tf_broadcaster.py to static_tf_broadcaster.cpython-310.pyc
+[1.895s] running install_data
+[1.895s] creating /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/share/ament_index
+[1.895s] creating /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/share/ament_index/resource_index
+[1.895s] creating /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/share/ament_index/resource_index/packages
+[1.895s] copying resource/demo_python_tf -> /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/share/ament_index/resource_index/packages
+[1.896s] copying package.xml -> /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/share/demo_python_tf
+[1.896s] running install_egg_info
+[1.897s] Copying ../../build/demo_python_tf/demo_python_tf.egg-info to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages/demo_python_tf-0.0.0-py3.10.egg-info
+[1.898s] running install_scripts
+[1.917s] Installing static_tf_broadcaster script to /home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/demo_python_tf
+[1.917s] writing list of installed files to '/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/install.log'
+[1.954s] Invoked command in '/home/tjk/chapt5/chapt5_ws/src/demo_python_tf' returned '0': PYTHONPATH=/home/tjk/chapt5/chapt5_ws/build/demo_python_tf/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tjk/chapt5/chapt5_ws/install/demo_python_tf/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/demo_python_tf build --build-base /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/build install --record /home/tjk/chapt5/chapt5_ws/build/demo_python_tf/install.log --single-version-externally-managed install_data

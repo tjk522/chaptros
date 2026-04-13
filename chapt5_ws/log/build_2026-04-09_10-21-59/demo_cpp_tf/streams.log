@@ -1,0 +1,52 @@
+[0.036s] Invoking command in '/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tjk/chapt5/chapt5_ws/src/demo_cpp_tf -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt5/chapt5_ws/install/demo_cpp_tf
+[1.445s] -- The C compiler identification is GNU 11.4.0
+[2.011s] -- The CXX compiler identification is GNU 11.4.0
+[2.122s] -- Detecting C compiler ABI info
+[2.412s] -- Detecting C compiler ABI info - done
+[2.420s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.421s] -- Detecting C compile features
+[2.433s] -- Detecting C compile features - done
+[2.440s] -- Detecting CXX compiler ABI info
+[2.542s] -- Detecting CXX compiler ABI info - done
+[2.549s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.551s] -- Detecting CXX compile features
+[2.551s] -- Detecting CXX compile features - done
+[2.655s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.924s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.184s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[3.343s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.373s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.386s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.437s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.517s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.671s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.679s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[3.983s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[4.063s] -- Found FastRTPS: /opt/ros/humble/include  
+[4.139s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.361s] -- Looking for pthread.h
+[4.494s] -- Looking for pthread.h - found
+[4.494s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.579s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[4.580s] -- Found Threads: TRUE  
+[4.745s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[5.187s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[5.187s]   By not providing "Findtf2_gemetry_msgs.cmake" in CMAKE_MODULE_PATH this
+[5.188s]   project has asked CMake to find a package configuration file provided by
+[5.188s]   "tf2_gemetry_msgs", but CMake did not find one.
+[5.188s] 
+[5.188s]   Could not find a package configuration file provided by "tf2_gemetry_msgs"
+[5.188s]   with any of the following names:
+[5.188s] 
+[5.188s]     tf2_gemetry_msgsConfig.cmake
+[5.188s]     tf2_gemetry_msgs-config.cmake
+[5.188s] 
+[5.188s] -- Configuring incomplete, errors occurred!
+[5.188s] See also "/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf/CMakeFiles/CMakeOutput.log".
+[5.188s]   Add the installation prefix of "tf2_gemetry_msgs" to CMAKE_PREFIX_PATH or
+[5.188s]   set "tf2_gemetry_msgs_DIR" to a directory containing one of the above
+[5.188s]   files.  If "tf2_gemetry_msgs" provides a separate development package or
+[5.188s]   SDK, be sure it has been installed.
+[5.188s] 
+[5.189s] [0m
+[5.198s] Invoked command in '/home/tjk/chapt5/chapt5_ws/build/demo_cpp_tf' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/tjk/chapt5/chapt5_ws/src/demo_cpp_tf -DCMAKE_INSTALL_PREFIX=/home/tjk/chapt5/chapt5_ws/install/demo_cpp_tf
